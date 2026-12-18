@@ -94,7 +94,7 @@ export type Project = {
   demo?: string;
   links?: readonly { label: string; href: string }[];
   downloads?: readonly { label: string; href: string }[];
-  // "resume" and "music" are drawn previews; the others show public/projects/<visual>.webp.
+  // The card shows public/projects/<visual>.webp.
   visual: "resume" | "music" | "kavach" | "aasaan" | "pesu" | "megamcast" | "web-studio";
 };
 

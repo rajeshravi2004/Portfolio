@@ -4,36 +4,10 @@ import { TechIcon } from "@/components/TechIcons";
 import { projects, type Project } from "@/lib/content";
 
 function ProjectVisual({ kind, title }: { kind: Project["visual"]; title: string }) {
-  if (kind !== "resume" && kind !== "music") {
-    return (
-      <div className="product-preview screenshot-preview">
-        <div className="preview-bar" aria-hidden="true"><i /><i /><i /><span>{title}</span></div>
-        <Image src={`/projects/${kind}.webp`} alt={`${title} website`} width={1200} height={800} sizes="(max-width: 900px) 92vw, 600px" />
-      </div>
-    );
-  }
-
-  if (kind === "resume") {
-    return (
-      <div className="product-preview resume-preview" aria-hidden="true">
-        <div className="preview-bar"><i /><i /><i /><span>Resume Studio / Editor</span></div>
-        <div className="resume-shell">
-          <aside><strong>Content</strong><span>Profile</span><span>Experience</span><span>Projects</span><span>Skills</span></aside>
-          <div className="resume-paper"><h4>Rajesh R</h4><small>Full-stack developer</small><i /><b /><i /><i /><b /><i /><i /></div>
-          <div className="resume-action">Export PDF</div>
-        </div>
-      </div>
-    );
-  }
-
   return (
-    <div className="product-preview music-preview" aria-hidden="true">
-      <div className="preview-bar"><i /><i /><i /><span>Rajify / For you</span></div>
-      <div className="music-shell">
-        <aside><strong>RAJIFY</strong><span>Discover</span><span>Your library</span><span>Playlists</span></aside>
-        <div className="music-content"><small>Made for you</small><h4>Keep the day moving.</h4><div className="album-row"><i>R</i><i>01</i><i>02</i></div></div>
-        <div className="player-bar"><span>Rajify mix</span><div><i /><b /><i /></div><small>02:18 / 03:42</small></div>
-      </div>
+    <div className="product-preview screenshot-preview">
+      <div className="preview-bar" aria-hidden="true"><i /><i /><i /><span>{title}</span></div>
+      <Image src={`/projects/${kind}.webp`} alt={`${title} website`} width={1200} height={800} sizes="(max-width: 900px) 92vw, 600px" />
     </div>
   );
 }
