@@ -93,38 +93,42 @@ Demo: https://rajaudios.vercel.app
 Downloads: Windows EXE: https://github.com/rajeshravi2004/RajAudios/releases/download/v1.1.0-downloads-preview/rajify-windows-setup.exe
 Android APK: https://github.com/rajeshravi2004/RajAudios/releases/download/v1.1.0-downloads-preview/rajify-android.apk
 
-Rajesh OS — AI knowledge workspace
-A multi-tenant workspace for creating document-grounded AI agents with recoverable file ingestion, hybrid retrieval, source citations, and versioned prompts.
-Features: Document studio and industry instruction packs; Private knowledge sources with cited answers; Publish agents as REST APIs and MCP tools.
-Technologies: React 19, TypeScript, FastAPI, Gemini AI, Supabase, PostgreSQL, pgvector.
-Repository: https://github.com/rajeshravi2004/rajesh-chatbot
-Demo: https://learnllm.vercel.app
+Kavach — Scam message checker
+Paste an SMS or WhatsApp message and find out whether it looks like a scam, and why. Kavach is a 2-billion-parameter model fine-tuned on messages received in India; the website uses a much smaller checker that runs inside the browser.
+Features: Matched a 31B model on 1,000 real test messages; English, Hindi, Tamil, Hinglish, and Tanglish; The web checker sends messages nowhere.
+Technologies: Python, Qwen3.5-2B, LoRA fine-tuning, scikit-learn, JavaScript.
+Repository: https://github.com/rajeshravi2004/kavach
+Demo: https://kavach-seven-lemon.vercel.app
+Hugging Face: https://huggingface.co/rajehsravi332/kavach-qwen3.5-2b-lora
+Kaggle: https://www.kaggle.com/datasets/uiux18/kavach-india-scam-sms
 
-Job Apply Pilot — Job application workspace
-A private workspace for managing job searches and applications across LinkedIn and Naukri, with a connected browser, reusable recruiter answers, and scheduled runs.
-Features: Application tracking, review requests, and CSV export; Profile editor and private resume uploads; Scheduled searches with daily limits and stop controls.
-Technologies: React 19, TypeScript, Node.js, Supabase, Playwright.
-Demo: https://job-apply-copilot-dun.vercel.app
+Aasaan — Board-exam tutor
+A tutor for Class 10 to 12 students that explains answers step by step in Tamil, Hindi, and English. It runs offline on a laptop with a small open model, and the web demo runs an even smaller one inside the browser. A fine-tuned model is in development.
+Features: Maths and science for Tamil Nadu and NCERT syllabuses; Calculations are checked by code; Answers from the student's own textbook PDFs.
+Technologies: Python, Qwen3.5, llama.cpp, RAG, JavaScript.
+Repository: https://github.com/rajeshravi2004/aasaan
+Demo: https://aasaan-five.vercel.app
+Hugging Face: https://huggingface.co/spaces/rajehsravi332/aasaan
 
-StockScope — Equity research dashboard
-A stock-research app for Indian and US equities with adjusted-history charts, forecast intervals, watchlists, and live quote monitoring.
-Features: Compare stocks and explore investment scenarios; Walk-forward validation and historical risk analysis; CSV import/export and live quote streams.
-Technologies: React 19, Node.js, Vite, Server-Sent Events, Playwright, Docker.
-Repository: https://github.com/rajeshravi2004/stockscope
-Demo: https://stockscope-production.vercel.app
+Pesu — Spoken-language tutor
+Say everyday phrases in ten languages, with the meaning in your own language. A small speech model listens inside the browser and shows which words it understood. A voice tutor that you can talk to is in development.
+Features: Six Indian languages including English, plus German, Japanese, Arabic, and French; A recorded voice for every phrase; Speech is checked on the device.
+Technologies: JavaScript, Whisper, Transformers.js, Piper TTS, Python.
+Demo: https://pesu-ten.vercel.app
+Hugging Face: https://huggingface.co/spaces/rajehsravi332/pesu
 
-Browser Lab — Browser APIs and DevTools
-A hands-on browser learning workspace with 57 runnable experiments, editable JavaScript, animated explanations, and guided Chrome DevTools exercises.
-Features: Learning paths, bookmarks, and progress tracking; Networking, storage, workers, and media experiments; Real CORS, streaming, SSE, and WebSocket endpoints.
-Technologies: React 19, Vite, Node.js, Web APIs, WebSockets, Playwright.
-Repository: https://github.com/rajeshravi2004/browser-lab
-Demo: https://browser-lab-mu.vercel.app
+MegamCast — Satellite rain forecast
+Rain for the next 1 to 10 hours over India and Sri Lanka, hour by hour, predicted from the live satellite picture by a small neural network trained on a laptop GPU.
+Features: Chance of rain and heavy rain for every 11 km; Cloud movement simulated hour by hour; Replay of past hours beside the rain that fell.
+Technologies: Python, PyTorch, U-Net, LightGBM, FastAPI, JavaScript.
+Demo: https://megamcast.vercel.app
+Hugging Face: https://huggingface.co/rajehsravi332/megamcast-rain-unet
 
-ZoroShop — AI-powered e-commerce
-An e-commerce platform combining product discovery, shopping carts, order history, and Stripe checkout with a voice-enabled Gemini shopping assistant.
-Features: Product catalog, category filters, and cart management; Site-aware AI answers and semantic search; Voice input and spoken assistant responses.
-Technologies: Django, Python, Gemini AI, FAISS, Stripe, Tailwind CSS.
-Repository: https://github.com/rajeshravi2004/zoroshop
+Web Studio — Component and style library
+A studio for browsing, recolouring, and copying interface components. It has 74 categories and 11,599 styles, and every variant follows your own colours.
+Features: Exports HTML, CSS, SCSS, Tailwind, Bootstrap, React, and Vue; Layouts, forms, charts, animations, and original SVG icons; MCP server for AI coding agents.
+Technologies: Vanilla JavaScript, HTML5, CSS3, Node.js, MCP.
+Demo: https://web-studio-ashy-delta.vercel.app
 
 OTHER PROJECTS DESCRIBED IN THE GITHUB PROFILE
 Clinical AI Platform: a private HIMS and clinical-agent architecture project separating clinical workflows from isolated AI workloads, with explicit service/data ownership, least-privileged access, auditable proposals, and human review. Listed technologies: NestJS, FastAPI, React, PostgreSQL, Prisma, Qdrant, FHIR, and RBAC. No public demo or repository is listed.
@@ -154,7 +158,7 @@ COMMON QUESTIONS
 Who is Rajesh? Rajesh R is a full-stack developer and AI engineer from Tamil Nadu, India, building healthcare and AI-powered products.
 Where does he work? Mittai Healthcare Private Limited, where he works on CareScribe.
 What is his education? BE in Information Technology from Annamalai University, 2021–2025, with an OGPA of 8.73.
-What are some of his projects? Resume Studio, Rajify, Rajesh OS, Job Apply Pilot, StockScope, Browser Lab, and ZoroShop.
+What are some of his projects? Resume Studio, Rajify, Kavach, Aasaan, Pesu, MegamCast, and Web Studio.
 Does he build AI applications? Yes. His listed work includes RAG, document-grounded agents, AI-assisted healthcare workflows, resume writing, and a shopping assistant.
 Does he work beyond frontend? Yes. His work includes backend services, databases, AI, automation, testing, cloud deployment, and security-related engineering.
 How can someone contact him? Email ravirajesh988@gmail.com or use the LinkedIn and portfolio links above.
