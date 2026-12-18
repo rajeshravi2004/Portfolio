@@ -159,7 +159,7 @@ Who is Rajesh? Rajesh R is a full-stack developer and AI engineer from Tamil Nad
 Where does he work? Mittai Healthcare Private Limited, where he works on CareScribe.
 What is his education? BE in Information Technology from Annamalai University, 2021–2025, with an OGPA of 8.73.
 What are some of his projects? Resume Studio, Rajify, Kavach, Aasaan, Pesu, MegamCast, and Web Studio.
-Does he build AI applications? Yes. His listed work includes RAG, document-grounded agents, AI-assisted healthcare workflows, resume writing, and a shopping assistant.
+Does he build AI applications? Yes. His listed work includes RAG, document-grounded agents, AI-assisted healthcare workflows, resume writing, scam-message detection, offline tutors, and satellite rain forecasting.
 Does he work beyond frontend? Yes. His work includes backend services, databases, AI, automation, testing, cloud deployment, and security-related engineering.
 How can someone contact him? Email ravirajesh988@gmail.com or use the LinkedIn and portfolio links above.
 Is he open to opportunities? His portfolio states he is available for new opportunities.
