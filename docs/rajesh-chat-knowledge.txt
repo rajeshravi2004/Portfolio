@@ -77,12 +77,11 @@ DCA (Diploma in Computer Application) (2021): MS Word, Excel, Tally ERP9, and Po
 Typewriting English Junior (2019): First class certification.
 
 FEATURED PROJECTS
-Resume Studio — Career productivity suite
-An AI-assisted resume workspace with reusable profiles, tailored resume versions, live previews, and flexible templates for individuals, career coaches, and teams.
-Features: ATS analysis and job-description matching; AI writing and LinkedIn profile import; PDF, DOCX, HTML, and JSON exports.
-Technologies: React, Node.js, Express.js, Supabase, OpenAI, Puppeteer.
-Repository: https://github.com/rajeshravi2004/Resume-Builder
-Demo: https://resume-builder-seven-sandy.vercel.app
+VectorMind — AI agent platform
+A multi-tenant platform that turns private documents into evidence-grounded AI agents, tests them against evaluation sets, and publishes them as hosted REST APIs and MCP servers.
+Features: Hybrid semantic and full-text retrieval with citations; Evaluation sets that gate publishing, plus per-user quotas; Resumable document indexing and 20 industry instruction packs.
+Technologies: Python, FastAPI, React, TypeScript, Gemini, Supabase, pgvector, MCP.
+Demo: https://rajesh-chatbot-2zcd.vercel.app
 
 Rajify — Music discovery platform
 A music discovery experience across web, Windows, and native Flutter Android apps, with YouTube-powered playback, personal libraries, and synced listening preferences.
@@ -92,6 +91,13 @@ Repository: https://github.com/rajeshravi2004/RajAudios
 Demo: https://rajaudios.vercel.app
 Downloads: Windows EXE: https://github.com/rajeshravi2004/RajAudios/releases/download/v1.1.0-downloads-preview/rajify-windows-setup.exe
 Android APK: https://github.com/rajeshravi2004/RajAudios/releases/download/v1.1.0-downloads-preview/rajify-android.apk
+
+Resume Studio — Career productivity suite
+An AI-assisted resume workspace with reusable profiles, tailored resume versions, live previews, and flexible templates for individuals, career coaches, and teams.
+Features: ATS analysis and job-description matching; AI writing and LinkedIn profile import; PDF, DOCX, HTML, and JSON exports.
+Technologies: React, Node.js, Express.js, Supabase, OpenAI, Puppeteer.
+Repository: https://github.com/rajeshravi2004/Resume-Builder
+Demo: https://resume-builder-seven-sandy.vercel.app
 
 Kavach — Scam message checker
 Paste an SMS or WhatsApp message and find out whether it looks like a scam, and why. Kavach is a 2-billion-parameter model fine-tuned on messages received in India; the website uses a much smaller checker that runs inside the browser.
@@ -158,7 +164,7 @@ COMMON QUESTIONS
 Who is Rajesh? Rajesh R is a full-stack developer and AI engineer from Tamil Nadu, India, building healthcare and AI-powered products.
 Where does he work? Mittai Healthcare Private Limited, where he works on CareScribe.
 What is his education? BE in Information Technology from Annamalai University, 2021–2025, with an OGPA of 8.73.
-What are some of his projects? Resume Studio, Rajify, Kavach, Aasaan, Pesu, MegamCast, and Web Studio.
+What are some of his projects? VectorMind, Rajify, Resume Studio, Kavach, Aasaan, Pesu, MegamCast, and Web Studio.
 Does he build AI applications? Yes. His listed work includes RAG, document-grounded agents, AI-assisted healthcare workflows, resume writing, scam-message detection, offline tutors, and satellite rain forecasting.
 Does he work beyond frontend? Yes. His work includes backend services, databases, AI, automation, testing, cloud deployment, and security-related engineering.
 How can someone contact him? Email ravirajesh988@gmail.com or use the LinkedIn and portfolio links above.

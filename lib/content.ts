@@ -95,20 +95,19 @@ export type Project = {
   links?: readonly { label: string; href: string }[];
   downloads?: readonly { label: string; href: string }[];
   // The card shows public/projects/<visual>.webp.
-  visual: "resume" | "music" | "kavach" | "aasaan" | "pesu" | "megamcast" | "web-studio";
+  visual: "vectormind" | "resume" | "music" | "kavach" | "aasaan" | "pesu" | "megamcast" | "web-studio";
 };
 
 export const projects: readonly Project[] = [
   {
     number: "01",
-    title: "Resume Studio",
-    type: "Career productivity suite",
-    description: "An AI-assisted resume workspace with reusable profiles, tailored resume versions, live previews, and flexible templates for individuals, career coaches, and teams.",
-    features: ["ATS analysis and job-description matching", "AI writing and LinkedIn profile import", "PDF, DOCX, HTML, and JSON exports"],
-    stack: ["React", "Node.js", "Express.js", "Supabase", "OpenAI", "Puppeteer"],
-    github: "https://github.com/rajeshravi2004/Resume-Builder",
-    demo: "https://resume-builder-seven-sandy.vercel.app",
-    visual: "resume",
+    title: "VectorMind",
+    type: "AI agent platform",
+    description: "A multi-tenant platform that turns private documents into evidence-grounded AI agents, tests them against evaluation sets, and publishes them as hosted REST APIs and MCP servers.",
+    features: ["Hybrid semantic and full-text retrieval with citations", "Evaluation sets that gate publishing, plus per-user quotas", "Resumable document indexing and 20 industry instruction packs"],
+    stack: ["Python", "FastAPI", "React", "TypeScript", "Gemini", "Supabase", "pgvector", "MCP"],
+    demo: "https://rajesh-chatbot-2zcd.vercel.app",
+    visual: "vectormind",
   },
   {
     number: "02",
@@ -127,6 +126,17 @@ export const projects: readonly Project[] = [
   },
   {
     number: "03",
+    title: "Resume Studio",
+    type: "Career productivity suite",
+    description: "An AI-assisted resume workspace with reusable profiles, tailored resume versions, live previews, and flexible templates for individuals, career coaches, and teams.",
+    features: ["ATS analysis and job-description matching", "AI writing and LinkedIn profile import", "PDF, DOCX, HTML, and JSON exports"],
+    stack: ["React", "Node.js", "Express.js", "Supabase", "OpenAI", "Puppeteer"],
+    github: "https://github.com/rajeshravi2004/Resume-Builder",
+    demo: "https://resume-builder-seven-sandy.vercel.app",
+    visual: "resume",
+  },
+  {
+    number: "04",
     title: "Kavach",
     type: "Scam message checker",
     description: "Paste an SMS or WhatsApp message and find out whether it looks like a scam, and why. Kavach is a 2-billion-parameter model fine-tuned on messages received in India; the website uses a much smaller checker that runs inside the browser.",
@@ -141,7 +151,7 @@ export const projects: readonly Project[] = [
     visual: "kavach",
   },
   {
-    number: "04",
+    number: "05",
     title: "Aasaan",
     type: "Board-exam tutor",
     description: "A tutor for Class 10 to 12 students that explains answers step by step in Tamil, Hindi, and English. It runs offline on a laptop with a small open model, and the web demo runs an even smaller one inside the browser. A fine-tuned model is in development.",
@@ -153,7 +163,7 @@ export const projects: readonly Project[] = [
     visual: "aasaan",
   },
   {
-    number: "05",
+    number: "06",
     title: "Pesu",
     type: "Spoken-language tutor",
     description: "Say everyday phrases in ten languages, with the meaning in your own language. A small speech model listens inside the browser and shows which words it understood. A voice tutor that you can talk to is in development.",
@@ -164,7 +174,7 @@ export const projects: readonly Project[] = [
     visual: "pesu",
   },
   {
-    number: "06",
+    number: "07",
     title: "MegamCast",
     type: "Satellite rain forecast",
     description: "Rain for the next 1 to 10 hours over India and Sri Lanka, hour by hour, predicted from the live satellite picture by a small neural network trained on a laptop GPU.",
@@ -175,7 +185,7 @@ export const projects: readonly Project[] = [
     visual: "megamcast",
   },
   {
-    number: "07",
+    number: "08",
     title: "Web Studio",
     type: "Component and style library",
     description: "A studio for browsing, recolouring, and copying interface components. It has 74 categories and 11,599 styles, and every variant follows your own colours.",

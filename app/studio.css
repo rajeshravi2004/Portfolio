@@ -156,6 +156,7 @@ html[data-theme="light"] .button { color: #fff; }
 .tech-icon-brand.tech-icon-surface { padding: 2px; border-radius: 3px; background: #f5f7fa; }
 .featured-projects { gap: 30px; }
 .project-card { --project-accent: #a5e2c3; grid-template-columns: 1.12fr 1fr; min-height: 490px; border-radius: 16px; background: var(--panel); box-shadow: none; backdrop-filter: none; }
+.project-vectormind { --project-accent: #6ee7b7; }
 .project-resume { --project-accent: #c4b5fd; }
 .project-music { --project-accent: #ebbd88; }
 .project-kavach { --project-accent: #f49a9f; }

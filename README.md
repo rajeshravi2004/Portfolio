@@ -32,7 +32,7 @@ npm run start  # run the production build
 
 ## Content updates
 
-The featured projects appear in this order: Resume Studio, Rajify, Kavach, Aasaan, Pesu, MegamCast, and Web Studio. The hero project count follows this list automatically. Project entries support optional live demos, source links, and other links such as Hugging Face or Kaggle.
+The featured projects appear in this order: VectorMind, Rajify, Resume Studio, Kavach, Aasaan, Pesu, MegamCast, and Web Studio. The hero project count follows this list automatically. Project entries support optional live demos, source links, and other links such as Hugging Face or Kaggle.
 
 Most structured portfolio content lives in [`lib/content.ts`](./lib/content.ts), and gallery content lives in [`lib/quotes.ts`](./lib/quotes.ts). The availability and experience strings are centralized in `siteConfig` so they can be updated without searching through components. The complete content inventory remains in [`PORTFOLIO_CONTENT.md`](./PORTFOLIO_CONTENT.md).
 
