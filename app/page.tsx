@@ -90,7 +90,7 @@ export default function Home() {
             <div className="role-list">
               {roles.map((role, index) => (
                 <article key={`${role.title}-${role.period}`} data-reveal="slide" data-spotlight>
-                  <div className="role-number"><a href={role.website} target="_blank" rel="noreferrer" aria-label={`${role.company} website`} className="company-logo"><Image src={role.logo} alt={`${role.company} logo`} width={48} height={48} loading="eager" /></a><span>{String(index + 1).padStart(2, "0")}</span></div>
+                  <div className="role-number">{"logo" in role ? <a href={role.website} target="_blank" rel="noreferrer" aria-label={`${role.company} website`} className="company-logo"><Image src={role.logo} alt={`${role.company} logo`} width={48} height={48} loading="eager" /></a> : <div className="company-logo company-initials" aria-hidden="true">{role.company.split(" ").slice(0, 2).map((word) => word[0]).join("")}</div>}<span>{String(index + 1).padStart(2, "0")}</span></div>
                   <div className="role-main">
                     <div className="role-period"><span>{role.period}</span>{index === 0 && <span className="current-role"><i />Current</span>}</div>
                     <div className="role-title"><h3>{role.title}</h3></div>

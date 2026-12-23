@@ -33,9 +33,7 @@ export const roles = [
   },
   {
     title: "Fullstack Intern Developer",
-    company: "Mittai Healthcare Private Limited",
-    logo: "/company-logos/mittai.png",
-    website: "https://carescribe.health",
+    company: "Medify Software Private Limited",
     period: "Mar 2025–Jun 2025",
     location: "Chennai, India",
     description: "Developed healthcare workflows for doctors, including OPD, IPD, and discharge summary generation. Integrated LLM-driven responses and worked across React, Node.js, Python, PostgreSQL, Google Cloud, Docker, Kubernetes, Pub/Sub, and WebSockets.",

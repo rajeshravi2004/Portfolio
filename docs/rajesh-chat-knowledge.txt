@@ -29,7 +29,7 @@ Built CareScribe, a full-stack medical transcription platform that converts doct
 Technologies: PostgreSQL, Express.js, Node.js, React, WebSockets, Cloud Storage, Pub/Sub
 
 Fullstack Intern Developer
-Company: Mittai Healthcare Private Limited
+Company: Medify Software Private Limited
 Dates: Mar 2025–Jun 2025
 Location: Chennai, India
 Developed healthcare workflows for doctors, including OPD, IPD, and discharge summary generation. Integrated LLM-driven responses and worked across React, Node.js, Python, PostgreSQL, Google Cloud, Docker, Kubernetes, Pub/Sub, and WebSockets.

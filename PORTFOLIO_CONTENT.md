@@ -114,7 +114,7 @@ I enjoy turning messy requirements into structured workflows: React interfaces, 
 
 ### Fullstack Intern Developer
 
-- **Company:** Mittai Healthcare Private Limited
+- **Company:** Medify Software Private Limited
 - **Period:** Mar 2025–Jun 2025
 - **Location:** Chennai, India
 - **Description:** Developed healthcare workflows for doctors, including OPD, IPD, and discharge summary generation. Integrated LLM-driven responses and worked across React, Node.js, Python, PostgreSQL, Google Cloud, Docker, Kubernetes, Pub/Sub, and WebSockets.
