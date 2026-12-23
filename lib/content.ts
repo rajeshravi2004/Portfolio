@@ -95,7 +95,7 @@ export type Project = {
   links?: readonly { label: string; href: string }[];
   downloads?: readonly { label: string; href: string }[];
   // The card shows public/projects/<visual>.webp.
-  visual: "vectormind" | "resume" | "music" | "kavach" | "aasaan" | "pesu" | "megamcast" | "web-studio";
+  visual: "vectormind" | "resume" | "music" | "kavach" | "aasaan" | "pesu" | "megamcast" | "web-studio" | "applypilot" | "sahayak" | "hims";
 };
 
 export const projects: readonly Project[] = [
@@ -193,5 +193,33 @@ export const projects: readonly Project[] = [
     stack: ["Vanilla JavaScript", "HTML5", "CSS3", "Node.js", "MCP"],
     demo: "https://web-studio-ashy-delta.vercel.app",
     visual: "web-studio",
+  },
+  {
+    number: "09",
+    title: "Apply Pilot",
+    type: "Job application assistant",
+    description: "A saved-answers vault and a browser extension that fills job application forms on company career sites. You review every field and press Submit yourself; nothing is sent automatically.",
+    features: ["Autofill or suggest mode, with close matches highlighted for a second look", "Rule-based filling first; Gemini only for questions your saved answers cannot cover", "Never asks the model about salary, visa status, date of birth, or diversity questions"],
+    stack: ["React", "TypeScript", "Vite", "Supabase", "Chrome extension", "Gemini"],
+    demo: "https://job-apply-copilot-dun.vercel.app",
+    visual: "applypilot",
+  },
+  {
+    number: "10",
+    title: "Sahayak HR",
+    type: "HRMS with explainable AI",
+    description: "An open-source HRMS (Horilla, LGPL-2.1) extended with a policy assistant that cites handbook sections, resume screening with evidence and a bias guard, guarded natural-language HR queries, and five new modules for learning, India payroll compliance, engagement, self-service and talent planning.",
+    features: ["Self-written evals against baselines: held-out resume ranking correlation 0.93 vs 0.08 for Horilla's built-in matcher; policy answers cite handbook sections", "Read-only SQL guard blocked 25 of 25 hand-written attacks and 15 of 15 prompt injections", "Employee copilot that can only read the signed-in person's own records"],
+    stack: ["Python", "Django", "Horilla", "SQLite", "PostgreSQL", "Gemini", "sqlglot", "fastembed"],
+    visual: "sahayak",
+  },
+  {
+    number: "11",
+    title: "Hospital system on CARE",
+    type: "Healthcare information system",
+    description: "Work in progress on top of CARE, the open-source hospital information system from the Open Healthcare Network (MIT licence): extension plugins for teleconsultation, medication safety, drug registers, AI-assisted notes with governance, and DPDP privacy controls, with an India compliance gap analysis (ABDM, NABH).",
+    features: ["Gap analysis of CARE against an India-ready hospital system", "Plugins built and tested in isolated stacks, separate from the CARE core", "Synthetic patient data only"],
+    stack: ["Django", "React", "TypeScript", "PostgreSQL", "FHIR", "LiveKit", "Docker"],
+    visual: "hims",
   },
 ] as const;

@@ -164,6 +164,9 @@ html[data-theme="light"] .button { color: #fff; }
 .project-pesu { --project-accent: #93c5fd; }
 .project-megamcast { --project-accent: #7dd3e8; }
 .project-web-studio { --project-accent: #c4b5fd; }
+.project-applypilot { --project-accent: #8fb4ff; }
+.project-sahayak { --project-accent: #f0a58c; }
+.project-hims { --project-accent: #7fd6b0; }
 .screenshot-preview img { display: block; width: 100%; height: auto; }
 .project-downloads { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 .project-downloads a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 13px; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); font-size: 10px; font-weight: 700; }
