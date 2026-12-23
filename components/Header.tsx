@@ -1,9 +1,11 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, CloseIcon, GithubIcon, LinkedinIcon, MailIcon, MenuIcon, MoonIcon, SunIcon } from "@/components/Icons";
 import { siteConfig } from "@/lib/content";
 import { PortfolioChat } from "@/components/PortfolioChat";
+import faceImage from "@/src/assets/rajesh-face.webp";
 
 const nav = [
   ["About", "about"], ["Experience", "experience"], ["Work", "work"], ["Stack", "skills"], ["Quotes", "words"], ["Habits", "habits"], ["Contact", "contact"],
@@ -37,7 +39,7 @@ export function Header() {
   return (
     <header className="site-header">
       <a className="brand" href="#home" aria-label="Rajesh R, home">
-        <span className="brand-mark" aria-hidden="true">R</span>
+        <Image className="brand-mark" src={faceImage} alt="" width={36} height={36} priority />
         <span className="brand-word">Rajesh</span><span className="brand-dot">.</span>
       </a>
       <nav className="desktop-nav" aria-label="Main navigation">
