@@ -38,6 +38,8 @@ main { overflow: clip; }
 .desktop-nav { gap: 24px; }
 .desktop-nav a { font-size: 9px; color: var(--ink-soft); }
 .desktop-nav a:hover::after { background: var(--accent); }
+.desktop-nav a[aria-current], .mobile-menu nav a[aria-current] { color: var(--accent); }
+.desktop-nav a[aria-current]::after { background: var(--accent); transform: scaleX(1); }
 .header-actions { gap: 10px; }
 .header-actions .compact { display: none; }
 .theme-toggle, .motion-toggle { width: 36px; height: 36px; border-color: var(--line); }
@@ -96,7 +98,8 @@ html[data-theme="light"] .button { color: #fff; }
 .signature-stack > div { display: flex; flex: 1; flex-wrap: wrap; justify-content: space-between; gap: 18px; }
 .signature-stack > div > span { display: flex; align-items: center; gap: 8px; color: var(--ink-soft); font-size: 10px; }
 .signature-stack .tech-icon { width: 21px; height: 21px; }
-.page-section:not(.hero) { padding-block: 110px; }
+/* Menu links stop with the heading 48px below the header, not the full section padding. */
+.page-section:not(.hero) { --section-space: 110px; padding-block: var(--section-space); scroll-margin-top: calc(48px - var(--section-space)); }
 .section-kicker { font-size: 9px; font-weight: 500; letter-spacing: .12em; }
 .section-kicker i { width: 5px; height: 5px; }
 .section-heading h2 { max-width: 750px; font-size: clamp(36px, 4.2vw, 54px); font-weight: 500; letter-spacing: -.055em; line-height: 1.14; text-wrap: balance; }
@@ -356,7 +359,7 @@ html[data-motion="paused"] [data-spotlight]::before { display: none; }
 @media (max-width: 640px) {
   .site-header { padding-inline: 18px; }
   .site-width { width: calc(100% - 40px); }
-  .page-section:not(.hero) { padding-block: 75px; }
+  .page-section:not(.hero) { --section-space: 75px; }
   .hero { padding-top: 40px; padding-bottom: 25px; }
   .hero-grid { grid-template-columns: 1fr; gap: 48px; }
   .hero-content { padding: 0; }

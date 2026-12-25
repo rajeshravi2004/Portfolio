@@ -17,6 +17,7 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState<Theme>("light");
   const [motionPaused, setMotionPaused] = useState(false);
+  const [active, setActive] = useState("");
 
   useEffect(() => {
     setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
@@ -25,6 +26,23 @@ export function Header() {
     syncMotion();
     reduced.addEventListener("change", syncMotion);
     return () => reduced.removeEventListener("change", syncMotion);
+  }, []);
+
+  // The active tab is the last section that has scrolled past the upper part of the screen.
+  useEffect(() => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const line = window.innerHeight * 0.35;
+      const atEnd = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      const passed = nav.filter(([, id]) => (document.getElementById(id)?.getBoundingClientRect().top ?? Infinity) <= line);
+      setActive(atEnd ? nav[nav.length - 1][1] : passed.at(-1)?.[1] ?? "");
+    };
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
+    schedule();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    return () => { cancelAnimationFrame(frame); window.removeEventListener("scroll", schedule); window.removeEventListener("resize", schedule); };
   }, []);
 
   useEffect(() => {
@@ -43,7 +61,7 @@ export function Header() {
         <span className="brand-word">Rajesh</span><span className="brand-dot">.</span>
       </a>
       <nav className="desktop-nav" aria-label="Main navigation">
-        {nav.map(([label, id]) => <a key={id} href={`#${id}`}>{label}</a>)}
+        {nav.map(([label, id]) => <a key={id} href={`#${id}`} aria-current={active === id ? "location" : undefined}>{label}</a>)}
       </nav>
       <div className="header-actions">
         <PortfolioChat onOpen={() => setOpen(false)} />
@@ -81,7 +99,7 @@ export function Header() {
       </div>
       <div id="mobile-menu" className={`mobile-menu ${open ? "open" : ""}`} aria-hidden={!open}>
         <nav aria-label="Mobile navigation">
-          {nav.map(([label, id], index) => <a key={id} href={`#${id}`} onClick={() => setOpen(false)}><span>0{index + 1}</span>{label}</a>)}
+          {nav.map(([label, id], index) => <a key={id} href={`#${id}`} aria-current={active === id ? "location" : undefined} onClick={() => setOpen(false)}><span>0{index + 1}</span>{label}</a>)}
         </nav>
         <a className="button" href="#contact" onClick={() => setOpen(false)}>Let&apos;s work together <ArrowUpRight /></a>
       </div>
