@@ -8,28 +8,30 @@ const failed = "Your message could not be sent. Please email me directly instead
 
 export function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
-  const [error, setError] = useState("");
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
     setStatus("loading");
     try {
-      const response = await fetch("/api/contact", {
+      const data = new FormData(form);
+      const response = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+        // These IDs are public by design. The private key must never be used here.
+        body: JSON.stringify({
+          service_id: process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
+          template_id: process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
+          user_id: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY,
+          template_params: { from_name: data.get("name"), from_email: data.get("email"), subject: data.get("subject"), message: data.get("message") },
+        }),
+        signal: AbortSignal.timeout(15_000),
       });
-      if (!response.ok) {
-        const data = await response.json().catch(() => null);
-        setError(data?.error || failed);
-        setStatus("error");
-        return;
-      }
+      if (!response.ok) throw new Error(`EmailJS ${response.status}: ${await response.text()}`);
       form.reset();
       setStatus("success");
-    } catch {
-      setError(failed);
+    } catch (error) {
+      console.error("Contact form:", error);
       setStatus("error");
     }
   }
@@ -51,7 +53,7 @@ export function ContactForm() {
       </button>
       <p className={`form-status ${status}`} role="status" aria-live="polite">
         {status === "success" && "Message sent. Thank you, I will reply by email."}
-        {status === "error" && error}
+        {status === "error" && failed}
       </p>
     </form>
   );

@@ -36,7 +36,7 @@ The featured projects appear in this order: VectorMind, Rajify, Resume Studio, K
 
 Most structured portfolio content lives in [`lib/content.ts`](./lib/content.ts), and gallery content lives in [`lib/quotes.ts`](./lib/quotes.ts). The availability and experience strings are centralized in `siteConfig` so they can be updated without searching through components. The complete content inventory remains in [`PORTFOLIO_CONTENT.md`](./PORTFOLIO_CONTENT.md).
 
-The contact form sends through EmailJS from the `/api/contact` server route. Set `EMAILJS_SERVICE_ID`, `EMAILJS_TEMPLATE_ID` and `EMAILJS_PUBLIC_KEY`, and allow non-browser API requests under **Account → Security** in EmailJS. The template uses `from_name`, `from_email`, `subject` and `message`. The portfolio assistant and knowledge editor use Next.js server routes. Vercel deployment is configured in [`vercel.json`](./vercel.json).
+The contact form sends through EmailJS from the browser. Set `NEXT_PUBLIC_EMAILJS_SERVICE_ID`, `NEXT_PUBLIC_EMAILJS_TEMPLATE_ID` and `NEXT_PUBLIC_EMAILJS_PUBLIC_KEY` before building. These three values are public; never add the EmailJS private key. The template uses `from_name`, `from_email`, `subject` and `message`. The portfolio assistant and knowledge editor use Next.js server routes. Vercel deployment is configured in [`vercel.json`](./vercel.json).
 
 ## Portfolio chatbot and private editor
 

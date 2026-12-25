@@ -9,6 +9,6 @@ export default defineConfig({
     command: "node node_modules/next/dist/bin/next start -p 3108",
     url: "http://localhost:3108",
     reuseExistingServer: false,
-    env: { CHAT_ADMIN_PASSWORD: "local-browser-test-password", CHAT_DRIVE_FILE_URL: "https://docs.google.com/document/d/testDocumentId01234567890/edit", GOOGLE_SERVICE_ACCOUNT_EMAIL: "", GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY: "", GEMINI_API_KEY: "", EMAILJS_SERVICE_ID: "", EMAILJS_TEMPLATE_ID: "", EMAILJS_PUBLIC_KEY: "" },
+    env: { CHAT_ADMIN_PASSWORD: "local-browser-test-password", CHAT_DRIVE_FILE_URL: "https://docs.google.com/document/d/testDocumentId01234567890/edit", GOOGLE_SERVICE_ACCOUNT_EMAIL: "", GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY: "", GEMINI_API_KEY: "" },
   },
 });
